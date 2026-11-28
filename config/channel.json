@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Umamusume Trainer",
+  "vendor": "Cygames",
+  "build": "1.9.3",
+  "archive": {
+    "name": "Uma_trainer_1.9.3.exe",
+    "size": "38 mb",
+    "password": "X8MBOKGemS",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
