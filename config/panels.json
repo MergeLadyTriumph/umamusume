@@ -1,0 +1,10 @@
+{
+  "product": "Umamusume Trainer",
+  "build": "1.9.3",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
