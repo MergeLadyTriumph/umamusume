@@ -1,0 +1,16 @@
+# packing notes
+
+01 audit 1.9.3 71fb
+02 cut 1.9.3 a79a
+03 checksum 1.9.3 802b
+04 upload 1.9.3 0301
+05 asset 1.9.3 5157
+06 verify 1.9.3 e3b7
+07 sign 1.9.3 7f64
+08 tag 1.9.3 28d6
+09 pack 1.9.3 fdee
+10 patch 1.9.3 1bf9
+11 rebuild 1.9.3 5ccd
+12 stage 1.9.3 26b6
+13 delta 1.9.3 49ec
+14 mirror 1.9.3 05a7
